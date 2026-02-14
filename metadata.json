@@ -1,0 +1,5 @@
+{
+  "name": "StockZen",
+  "description": "A high-performance stock trading application featuring real-time price simulations, advanced charting, portfolio management, and Gemini-powered market insights.",
+  "requestFramePermissions": []
+}
